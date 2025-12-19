@@ -1,7 +1,7 @@
 <p align="left"> <img src="https://res.cloudinary.com/duej5khma/image/upload/v1766144549/github-header-banner_pw3mgp.png" alt="juliettengum" /> </p>
 
 <h3 align="center">Full Stack Developer | Building Scalable Web Solutions</h3>
-<p> I'm a Full Stack Developer with 2 years of experience crafting robust web applications. I specialize in the MERN stack and modern JavaScript ecosystems, with a passion for creating seamless user experiences and efficient backend architectures. </p>
+<p> I'm a Full Stack Developer with 2 years of experience building web applications across the JavaScript ecosystem. I work with React, Nextjs , Typescript Node.js, and modern databases to build full-stack solutions. </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=juliettengum" alt="juliettengum" /></a> </p>
 
